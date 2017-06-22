@@ -1,1 +1,1 @@
-Welcome to the vr-war-drum wiki!
+歡迎來臨VR戰鼓的wiki!
